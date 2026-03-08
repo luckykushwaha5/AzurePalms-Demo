@@ -1,0 +1,209 @@
+{
+    "nav": {
+        "rooms": "Chambres",
+        "amenities": "Équipements",
+        "gallery": "Galerie",
+        "reviews": "Avis",
+        "location": "Emplacement",
+        "bookNow": "Réserver"
+    },
+    "hero": {
+        "title": "Évadez-vous vers",
+        "titleAccent": "Le Luxe à Goa",
+        "subtitle": "Découvrez la vie en bord de mer cinq étoiles",
+        "cta": "Réservez Votre Séjour",
+        "scrollDown": "Défiler",
+        "checkIn": "Arrivée",
+        "checkOut": "Départ",
+        "guests": "Nombre de Personnes",
+        "checkAvailability": "Vérifier la Disponibilité",
+        "lowAvailability": "Plus que 2 chambres pour ces dates"
+    },
+    "rooms": {
+        "badge": "Séjours Exclusifs",
+        "title": "Chambres de Luxe",
+        "titleAccent": "Suites",
+        "from": "à partir de",
+        "night": "NUIT",
+        "details": "Détails",
+        "bookNow": "Réserver",
+        "limitedRooms": "Plus que {{count}} chambres",
+        "data": {
+            "ocean-view-suite": {
+                "title": "Suite Vue Océan",
+                "description": "Respirez l'air marin et profitez d'une vue panoramique sur la mer d'Oman depuis votre balcon privé. Un pur bonheur."
+            },
+            "garden-villa": {
+                "title": "Villa Jardin",
+                "description": "Un sanctuaire serein niché au milieu de jardins tropicaux luxuriants. Comprend une douche à effet pluie extérieure et un patio ombragé privé."
+            },
+            "private-pool-villa": {
+                "title": "Villa avec Piscine Privée",
+                "description": "Le summum de l'intimité et du luxe. Profitez de votre propre piscine à débordement, d'un service de majordome personnel et d'un accès exclusif."
+            }
+        }
+    },
+    "amenities": {
+        "badge": "Expériences Extraordinaires",
+        "title": "Au-delà de",
+        "titleAccent": "L'ordinaire",
+        "subtitle": "Séjour",
+        "description": "Plongez dans un monde de luxe raffiné où chaque détail est soigné pour votre détente et votre plaisir ultimes.",
+        "features": {
+            "services": "Services de Conciergerie",
+            "supervision": "Supervision d'Experts",
+            "sessions": "Sessions Privées Exclusives"
+        },
+        "data": {
+            "pool": {
+                "title": "Piscine à Débordement",
+                "description": "Détendez-vous dans notre piscine à débordement à température contrôlée avec vue sur l'océan."
+            },
+            "spa": {
+                "title": "Spa de Bien-être",
+                "description": "Découvrez des soins ayurvédiques ancestraux dans un cadre moderne et tranquille."
+            },
+            "dining": {
+                "title": "Fine Dining",
+                "description": "Savourez une cuisine de classe mondiale préparée par des chefs étoilés au guide Michelin."
+            }
+        }
+    },
+    "gallery": {
+        "badge": "Voyage Visuel",
+        "title": "Moments d'",
+        "titleAccent": "Élégance",
+        "categories": {
+            "Exterior": "Extérieur",
+            "Interior": "Intérieur",
+            "Wellness": "Bien-être",
+            "Dining": "Restauration",
+            "Private": "Privé"
+        }
+    },
+    "reviews": {
+        "badge": "Témoignages",
+        "title": "Histoires de",
+        "titleAccent": "Pur Délice",
+        "data": [
+            {
+                "content": "Le complexe le plus extraordinaire de Goa. Dès notre arrivée, nous avons été traités comme des rois. La villa avec piscine privée est un rêve devenu réalité."
+            },
+            {
+                "content": "Un séjour inoubliable. L'attention portée aux détails est incroyable. La gastronomie au restaurant Fine Dining est tout simplement mémorable."
+            },
+            {
+                "content": "Le spa est absolument fantastique. Les soins ayurvédiques m'ont laissé totalement renouvelée. Nous reviendrons certainement l'année prochaine."
+            }
+        ]
+    },
+    "location": {
+        "badge": "La Destination",
+        "title": "Notre Sanctuaire",
+        "titleAccent": "Côtier",
+        "labels": {
+            "Address": "Adresse",
+            "Contact": "Contact",
+            "Enquiries": "Demandes",
+            "Reception": "Réception"
+        },
+        "values": {
+            "address": "12-A, Boulevard du Bord de Mer, Nord Goa, 403509, Inde",
+            "reception": "Ouvert 24h/24 et 7j/7 pour votre commodité"
+        },
+        "map": {
+            "title": "Azure Palms",
+            "subtitle": "La Première Destination de Luxe de Goa"
+        }
+    },
+    "footer": {
+        "description": "Redéfinir l'hospitalité de luxe sur les rivages dorés de Goa. Un sanctuaire pour l'âme, un festin pour les sens.",
+        "quickLinks": {
+            "title": "Le Resort",
+            "links": [
+                "Chambres & Suites",
+                "Fine Dining",
+                "Salon au Bord de la Piscine",
+                "Plage Privée"
+            ]
+        },
+        "wellness": {
+            "title": "Bien-être",
+            "links": [
+                "Spa Ayurvédique",
+                "Retraite de Yoga",
+                "Centre de Fitness",
+                "Guérison Holistique"
+            ]
+        },
+        "newsletter": {
+            "title": "S'abonner",
+            "description": "Rejoignez notre liste exclusive pour recevoir les annonces de nouveaux services et des offres privées.",
+            "placeholder": "ADRESSE E-MAIL",
+            "button": "S'INSCRIRE"
+        },
+        "bottom": {
+            "rights": "© 2026 Azure Palms Goa. Tous droits réservés.",
+            "policies": [
+                "Politique de Confidentialité",
+                "Conditions d'Utilisation",
+                "Politique de Cookies"
+            ]
+        }
+    },
+    "bookingModal": {
+        "badge": "Réservation Privée",
+        "title": "Réservez Votre Séjour",
+        "arrival": "Arrivée",
+        "departure": "Départ",
+        "partySize": "Nombre d'Invités",
+        "roomType": "Type de Villa",
+        "guestName": "NOM DE L'INVITÉ PRESTIGIEUX",
+        "email": "E-MAIL POUR LA CORRESPONDANCE",
+        "phone": "NUMÉRO DE CONTACT SÉCURISÉ",
+        "submit": "CONFIRMER LA RÉSERVATION",
+        "required": "Requis",
+        "pricing": "Détails de la Tarification",
+        "nightsRate": "Tarif pour {{count}} Nuits",
+        "weekendFee": "Supplément Weekend",
+        "extraGuestFee": "Frais d'Invité Supplémentaire",
+        "total": "Montant Total",
+        "taxes": "Toutes les taxes de luxe et frais de conciergerie inclus",
+        "selectDates": "Sélectionnez les dates pour voir votre tarif personnalisé",
+        "success": "Réservation Verrouillée",
+        "successDesc": "Votre villa est réservée. Notre concierge vous contactera sous peu pour finaliser les détails."
+    },
+    "paymentModal": {
+        "title": "Paiement Sécurisé",
+        "subtitle": "Complétez votre réservation",
+        "cardNumber": "Numéro de Carte",
+        "expiry": "MM/AA",
+        "cvv": "CVV",
+        "pay": "Payer Maintenant",
+        "processing": "Vérification...",
+        "success": "Paiement Réussi",
+        "confirmed": "Réservation Confirmée",
+        "bookingId": "ID de Réservation"
+    },
+    "floatingBar": {
+        "arrival": "Arrivée",
+        "departure": "Départ",
+        "partySize": "Nombre d'Invités",
+        "reserve": "Réserver",
+        "placeholder": "CHOISIR DATE"
+    },
+    "roomComparison": {
+        "badge": "Choisissez Votre Expérience",
+        "title": "Comparaison de Chambres",
+        "featureBreakdown": "Détail des caractéristiques",
+        "recommended": "Recommandé",
+        "features": {
+            "price": "Prix par nuit",
+            "capacity": "Invités autorisés",
+            "hasPool": "Piscine privée",
+            "hasOceanView": "Vue sur l'océan",
+            "hasBreakfast": "Petit-déjeuner inclus"
+        },
+        "footerNote": "* Toutes les villas incluent le Wi-Fi haut débit, un service d'étage 24h/24 et 7j/7 et un accès conciergerie personnalisé."
+    }
+}

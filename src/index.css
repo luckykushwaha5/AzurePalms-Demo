@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  :root {
+    --primary: #003366;
+    --secondary: #F5F5DC;
+    --gold: #D4AF37;
+  }
+
+  body {
+    @apply bg-secondary text-premium-900 font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .luxury-button {
+    @apply px-8 py-3 bg-gold text-white font-medium tracking-wider uppercase transition-all duration-300 hover:bg-gold/90 hover:scale-105 active:scale-95 disabled:bg-gray-400 shadow-lg;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20;
+  }
+
+  .nav-link {
+    @apply text-premium-900/70 hover:text-gold transition-colors duration-200 text-sm uppercase tracking-widest font-medium;
+  }
+
+  .glass-panel {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl shadow-2xl;
+  }
+
+  .luxury-input {
+    @apply w-full bg-white/5 border border-white/10 py-3 px-4 text-white text-sm focus:border-gold focus:outline-none transition-colors rounded-lg backdrop-blur-sm;
+  }
+}

@@ -1,0 +1,209 @@
+{
+    "nav": {
+        "rooms": "Rooms",
+        "amenities": "Amenities",
+        "gallery": "Gallery",
+        "reviews": "Reviews",
+        "location": "Location",
+        "bookNow": "Book Now"
+    },
+    "hero": {
+        "title": "Escape to",
+        "titleAccent": "Luxury in Goa",
+        "subtitle": "Experience five-star beachfront living",
+        "cta": "Book Your Stay",
+        "scrollDown": "Scroll Down",
+        "checkIn": "Arrival",
+        "checkOut": "Departure",
+        "guests": "Party Size",
+        "checkAvailability": "Check Availability",
+        "lowAvailability": "Only 2 rooms left for these dates"
+    },
+    "rooms": {
+        "badge": "Exclusive Stays",
+        "title": "Luxury Rooms",
+        "titleAccent": "Suites",
+        "from": "from",
+        "night": "NIGHT",
+        "details": "Details",
+        "bookNow": "Book Now",
+        "limitedRooms": "Only {{count}} rooms left",
+        "data": {
+            "ocean-view-suite": {
+                "title": "Ocean View Suite",
+                "description": "Breathe in the salty sea air and enjoy panoramic views of the Arabian Sea from your private balcony. Pure bliss."
+            },
+            "garden-villa": {
+                "title": "Garden Villa",
+                "description": "A serene sanctuary nestled amidst lush tropical gardens. Features an outdoor rain shower and a private shaded patio."
+            },
+            "private-pool-villa": {
+                "title": "Private Pool Villa",
+                "description": "The ultimate in privacy and luxury. Enjoy your own infinity pool, personal butler service, and exclusive access."
+            }
+        }
+    },
+    "amenities": {
+        "badge": "Extraordinary Experiences",
+        "title": "Beyond the",
+        "titleAccent": "Ordinary",
+        "subtitle": "Stay",
+        "description": "Immerse yourself in a world of refined luxury where every detail is curated for your ultimate relaxation and delight.",
+        "features": {
+            "services": "Curated Services",
+            "supervision": "Expert Supervision",
+            "sessions": "Exclusive Private Sessions"
+        },
+        "data": {
+            "pool": {
+                "title": "Infinity Pool",
+                "description": "Relax in our temperature-controlled infinity pool overlooking the ocean."
+            },
+            "spa": {
+                "title": "Wellness Spa",
+                "description": "Experience ancient Ayurvedic treatments in a modern, tranquil setting."
+            },
+            "dining": {
+                "title": "Fine Dining",
+                "description": "Enjoy world-class cuisine prepared by Michelin-starred chefs."
+            }
+        }
+    },
+    "gallery": {
+        "badge": "Visual Journey",
+        "title": "Moments of",
+        "titleAccent": "Elegance",
+        "categories": {
+            "Exterior": "Exterior",
+            "Interior": "Interior",
+            "Wellness": "Wellness",
+            "Dining": "Dining",
+            "Private": "Private"
+        }
+    },
+    "reviews": {
+        "badge": "Guest Testimonials",
+        "title": "Stories of",
+        "titleAccent": "Pure Delight",
+        "data": [
+            {
+                "content": "The most extraordinary resort in Goa. From the moment we arrived, we were treated like royalty. The private pool villa is a dream come true."
+            },
+            {
+                "content": "An unforgettable stay. The attention to detail is incredible. The gastronomy at the Fine Dining restaurant is simply memorable."
+            },
+            {
+                "content": "The spa is absolutely fantastic. The Ayurvedic treatments left me totally renewed. We will definitely be back next year."
+            }
+        ]
+    },
+    "location": {
+        "badge": "The Destination",
+        "title": "Our Coastal",
+        "titleAccent": "Sanctuary",
+        "labels": {
+            "Address": "Address",
+            "Contact": "Contact",
+            "Enquiries": "Enquiries",
+            "Reception": "Reception"
+        },
+        "values": {
+            "address": "12-A, Beachfront Boulevard, North Goa, 403509, India",
+            "reception": "Open 24/7 for your convenience"
+        },
+        "map": {
+            "title": "Azure Palms",
+            "subtitle": "Goa's Premier Luxury Destination"
+        }
+    },
+    "footer": {
+        "description": "Redefining luxury hospitality on the golden shores of Goa. A sanctuary for the soul, a feast for the senses.",
+        "quickLinks": {
+            "title": "The Resort",
+            "links": [
+                "Rooms & Suites",
+                "Fine Dining",
+                "Poolside Lounge",
+                "Private Beach"
+            ]
+        },
+        "wellness": {
+            "title": "Wellness",
+            "links": [
+                "Ayurvedic Spa",
+                "Yoga Retreat",
+                "Fitness Center",
+                "Holistic Healing"
+            ]
+        },
+        "newsletter": {
+            "title": "Subscribe",
+            "description": "Join our exclusive list to receive announcements of new services and private offers.",
+            "placeholder": "EMAIL ADDRESS",
+            "button": "SIGN UP"
+        },
+        "bottom": {
+            "rights": "© 2026 Azure Palms Goa. All rights reserved.",
+            "policies": [
+                "Privacy Policy",
+                "Terms of Service",
+                "Cookie Policy"
+            ]
+        }
+    },
+    "bookingModal": {
+        "badge": "Private Reservation",
+        "title": "Book Your Stay",
+        "arrival": "Arrival",
+        "departure": "Departure",
+        "partySize": "Party Size",
+        "roomType": "Villa Type",
+        "guestName": "NAME OF THE PRESTIGIOUS GUEST",
+        "email": "EMAIL FOR CORRESPONDENCE",
+        "phone": "SECURE CONTACT NUMBER",
+        "submit": "CONFIRM RESERVATION",
+        "required": "Required",
+        "pricing": "Pricing Breakdown",
+        "nightsRate": "{{count}} Nights Rate",
+        "weekendFee": "Weekend Surcharge",
+        "extraGuestFee": "Extra Guest Fee",
+        "total": "Total Amount",
+        "taxes": "All luxury taxes and concierge fees included",
+        "selectDates": "Select dates to view your custom pricing",
+        "success": "Reservation Locked",
+        "successDesc": "Your villa is reserved. Our concierge will contact you shortly to finalize the details."
+    },
+    "paymentModal": {
+        "title": "Secure Payment",
+        "subtitle": "Complete your reservation",
+        "cardNumber": "Card Number",
+        "expiry": "MM/YY",
+        "cvv": "CVV",
+        "pay": "Pay Now",
+        "processing": "Verifying...",
+        "success": "Payment Successful",
+        "confirmed": "Booking Confirmed",
+        "bookingId": "Booking ID"
+    },
+    "floatingBar": {
+        "arrival": "Arrival",
+        "departure": "Departure",
+        "partySize": "Party Size",
+        "reserve": "Reserve Now",
+        "placeholder": "SELECT DATE"
+    },
+    "roomComparison": {
+        "badge": "Choose Your Experience",
+        "title": "Room Comparison",
+        "featureBreakdown": "Feature breakdown",
+        "recommended": "Recommended",
+        "features": {
+            "price": "Price per night",
+            "capacity": "Guests allowed",
+            "hasPool": "Private pool",
+            "hasOceanView": "Ocean view",
+            "hasBreakfast": "Breakfast included"
+        },
+        "footerNote": "* All villas include high-speed Wi-Fi, 24/7 room service, and personalized concierge access."
+    }
+}
