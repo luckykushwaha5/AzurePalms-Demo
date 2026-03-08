@@ -1,15 +1,20 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
+import heroImg from '../assets/images/hero.png';
+import roomOceanImg from '../assets/images/room-ocean.png';
+import amenitySpaImg from '../assets/images/amenity-spa.png';
+import amenityDiningImg from '../assets/images/amenity-dining.png';
+import roomPoolImg from '../assets/images/room-pool.png';
 
 const Gallery = () => {
     const { t } = useTranslation();
 
     const galleryImages = [
-        { src: '/src/assets/images/hero.png', category: 'Exterior', span: 'col-span-2 row-span-2' },
-        { src: '/src/assets/images/room-ocean.png', category: 'Interior', span: 'col-span-1 row-span-1' },
-        { src: '/src/assets/images/amenity-spa.png', category: 'Wellness', span: 'col-span-1 row-span-1' },
-        { src: '/src/assets/images/amenity-dining.png', category: 'Dining', span: 'col-span-1 row-span-2' },
-        { src: '/src/assets/images/room-pool.png', category: 'Private', span: 'col-span-1 row-span-1' },
+        { src: heroImg, category: 'Exterior', span: 'col-span-2 row-span-2' },
+        { src: roomOceanImg, category: 'Interior', span: 'col-span-1 row-span-1' },
+        { src: amenitySpaImg, category: 'Wellness', span: 'col-span-1 row-span-1' },
+        { src: amenityDiningImg, category: 'Dining', span: 'col-span-1 row-span-2' },
+        { src: roomPoolImg, category: 'Private', span: 'col-span-1 row-span-1' },
     ];
 
     return (

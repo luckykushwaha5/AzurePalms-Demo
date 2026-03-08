@@ -39,13 +39,14 @@ function App() {
     }
 
     return (
-        <div className="min-h-screen bg-premium-900">
+        <div className="min-h-screen bg-premium-900 relative">
             <AnimatePresence mode="wait">
                 {isPreloading ? (
                     <Preloader key="preloader" onComplete={() => setIsPreloading(false)} />
                 ) : (
                     <motion.div
                         key="main-content"
+                        className="relative w-full"
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ duration: 1.5 }}

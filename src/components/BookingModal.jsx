@@ -7,6 +7,7 @@ import 'react-datepicker/dist/react-datepicker.css';
 import { useState, useEffect, useMemo } from 'react';
 import { rooms } from '../data/rooms';
 import { calculateBookingPrice } from '../utils/pricing';
+import heroImg from '../assets/images/hero.png';
 
 const BookingModal = ({ isOpen, onClose, onConfirm, initialRoomId, initialCheckIn, initialCheckOut, initialGuests }) => {
     const { t } = useTranslation();
@@ -120,7 +121,7 @@ const BookingModal = ({ isOpen, onClose, onConfirm, initialRoomId, initialCheckI
                         <div className="hidden md:flex w-2/5 relative flex-col bg-primary overflow-y-auto">
                             <div className="relative h-64 shrink-0">
                                 <img
-                                    src="/src/assets/images/hero.png"
+                                    src={heroImg}
                                     alt="Luxury Resort"
                                     className="w-full h-full object-cover"
                                 />

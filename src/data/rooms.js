@@ -1,3 +1,9 @@
+import heroImg from '../assets/images/hero.png';
+import roomOceanImg from '../assets/images/room-ocean.png';
+import amenitySpaImg from '../assets/images/amenity-spa.png';
+import amenityDiningImg from '../assets/images/amenity-dining.png';
+import roomPoolImg from '../assets/images/room-pool.png';
+
 export const rooms = [
     {
         id: 'ocean-view-suite',
@@ -6,7 +12,7 @@ export const rooms = [
         price: 550,
         capacity: '2 Guests',
         roomsLeft: 2,
-        image: '/src/assets/images/room-ocean.png',
+        image: roomOceanImg,
         features: ['Panoramic View', 'Private Balcony', 'Marble Bathroom', 'Mini Bar'],
         hasPool: false,
         hasOceanView: true,
@@ -19,7 +25,7 @@ export const rooms = [
         price: 450,
         capacity: '2 Guests',
         roomsLeft: 5,
-        image: '/src/assets/images/amenity-spa.png', // Using spa image as a garden substitute for now
+        image: amenitySpaImg, // Using spa image as a garden substitute for now
         features: ['Tropical Garden View', 'Rain Shower', 'Outdoor Patio', 'Peaceful'],
         hasPool: false,
         hasOceanView: false,
@@ -32,7 +38,7 @@ export const rooms = [
         price: 950,
         capacity: '3 Guests',
         roomsLeft: 3,
-        image: '/src/assets/images/room-pool.png',
+        image: roomPoolImg,
         features: ['Private Infinity Pool', 'Personal Butler', 'Exclusive Access', 'Sun Deck'],
         hasPool: true,
         hasOceanView: true,
@@ -45,18 +51,18 @@ export const amenities = [
         id: 'pool',
         title: 'Infinity Pool',
         description: 'Relax in our temperature-controlled infinity pool overlooking the ocean.',
-        image: '/src/assets/images/hero.png',
+        image: heroImg,
     },
     {
         id: 'spa',
         title: 'Wellness Spa',
         description: 'Experience ancient Ayurvedic treatments in a modern, tranquil setting.',
-        image: '/src/assets/images/amenity-spa.png',
+        image: amenitySpaImg,
     },
     {
         id: 'dining',
         title: 'Fine Dining',
         description: 'Enjoy world-class cuisine prepared by Michelin-starred chefs.',
-        image: '/src/assets/images/amenity-dining.png',
+        image: amenityDiningImg,
     },
 ];
